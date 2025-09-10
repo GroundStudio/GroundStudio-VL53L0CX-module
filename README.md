@@ -2,9 +2,9 @@ GroundStudio Time of Flight Distance Sensor module
 ====================================
 ![TimeOfFlightModule REV0 0 1](https://github.com/GroundStudio/GroundStudio-VL53L0CX-module/assets/77836107/ef14e498-9b74-4e89-bbf4-fddd7aa15dc9)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/home/2515-modul-vl53l0x-senzor-de-distanta-groundstudio.html)
+Get it from [ardushop.ro](https://ardushop.ro/en/groundstudio/893-modul-vl53l0x-senzor-de-distanta-groundstudio-6427854000163.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
